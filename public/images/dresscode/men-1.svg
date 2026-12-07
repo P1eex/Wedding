@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Классический костюм с золотистым галстуком">
+  <defs>
+    <linearGradient id="m1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7f2"/>
+      <stop offset="0.55" stop-color="#f2e3ce"/>
+      <stop offset="1" stop-color="#e7d5bd"/>
+    </linearGradient>
+    <linearGradient id="m1jacket" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#a69275"/>
+      <stop offset="0.5" stop-color="#8b7355"/>
+      <stop offset="1" stop-color="#6b5740"/>
+    </linearGradient>
+    <linearGradient id="m1trouser" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7d6749"/>
+      <stop offset="1" stop-color="#5c4a35"/>
+    </linearGradient>
+    <linearGradient id="m1tie" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0" stop-color="#e8c9a8"/>
+      <stop offset="0.5" stop-color="#c9a961"/>
+      <stop offset="1" stop-color="#b8935f"/>
+    </linearGradient>
+    <radialGradient id="m1glow" cx="0.5" cy="0.28" r="0.62">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#m1bg)"/>
+  <circle cx="400" cy="300" r="300" fill="url(#m1glow)"/>
+  <ellipse cx="400" cy="900" rx="185" ry="24" fill="#6b5740" opacity="0.18"/>
+
+  <path d="M286 636 L514 636 L502 886 L420 886 L400 706 L380 886 L298 886 Z" fill="url(#m1trouser)"/>
+  <path d="M400 640 L400 706" stroke="#4a3b29" stroke-width="3" stroke-opacity="0.5"/>
+
+  <path d="M366 248 L434 248 L442 500 L358 500 Z" fill="#fdfbf7"/>
+  <path d="M366 248 L400 292 L376 320 L352 268 Z" fill="#f2ece2"/>
+  <path d="M434 248 L400 292 L424 320 L448 268 Z" fill="#f2ece2"/>
+
+  <path d="M400 292 L418 322 L410 500 L390 500 L382 322 Z" fill="url(#m1tie)"/>
+  <path d="M400 286 l16 14 -16 16 -16 -16 z" fill="#b8935f"/>
+
+  <path d="M366 248 C328 256 298 276 284 302 L262 640 L378 640 L394 320 Z" fill="url(#m1jacket)"/>
+  <path d="M434 248 C472 256 502 276 516 302 L538 640 L422 640 L406 320 Z" fill="url(#m1jacket)"/>
+  <path d="M366 248 L394 320 L350 404 L330 300 Z" fill="#9c8663"/>
+  <path d="M434 248 L406 320 L450 404 L470 300 Z" fill="#9c8663"/>
+
+  <path d="M284 302 C298 276 328 256 366 248" fill="none" stroke="#c9a961" stroke-opacity="0.45" stroke-width="3"/>
+  <path d="M516 302 C502 276 472 256 434 248" fill="none" stroke="#c9a961" stroke-opacity="0.45" stroke-width="3"/>
+
+  <rect x="452" y="424" width="56" height="10" rx="5" fill="#6b5740" opacity="0.65"/>
+  <path d="M458 424 l14 -18 12 10 12 -12 8 20 z" fill="#e8c9c9"/>
+  <rect x="292" y="470" width="56" height="10" rx="5" fill="#6b5740" opacity="0.65"/>
+
+  <circle cx="392" cy="536" r="7" fill="#c9a961"/>
+  <circle cx="392" cy="580" r="7" fill="#c9a961"/>
+
+  <g fill="#c9a961" opacity="0.6">
+    <path d="M158 236 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3 z"/>
+    <path d="M646 300 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3 z"/>
+    <path d="M170 742 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3 z"/>
+  </g>
+</svg>

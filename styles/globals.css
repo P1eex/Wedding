@@ -1,0 +1,77 @@
+:root {
+  --wedding-bg: #faf7f2;
+  --wedding-surface: #ffffff;
+  --wedding-blush: #e8c9c9;
+  --wedding-sand: #e8c9a8;
+  --wedding-gold: #d4a574;
+  --wedding-gold-deep: #b8935f;
+  --wedding-brown: #8b7355;
+  --wedding-ink: #4a4a4a;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--wedding-bg);
+  color: var(--wedding-ink);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--wedding-gold);
+  color: #ffffff;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--wedding-gold) rgba(139, 115, 85, 0.12);
+}
+
+*::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+*::-webkit-scrollbar-track {
+  background: rgba(139, 115, 85, 0.1);
+  border-radius: 999px;
+}
+
+*::-webkit-scrollbar-thumb {
+  border-radius: 999px;
+  border: 2px solid rgba(250, 247, 242, 0.9);
+  background: linear-gradient(180deg, #e8c9a8 0%, #d4a574 55%, #b8935f 100%);
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #d4a574 0%, #8b7355 100%);
+}
+
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+:focus-visible {
+  outline: 2px solid var(--wedding-gold-deep);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+input[type='file'] {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

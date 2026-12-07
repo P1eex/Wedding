@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Вечернее платье в пол">
+  <defs>
+    <linearGradient id="w1bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf7f2"/>
+      <stop offset="0.55" stop-color="#f7e7ce"/>
+      <stop offset="1" stop-color="#efe0cf"/>
+    </linearGradient>
+    <linearGradient id="w1gown" x1="0.2" y1="0" x2="0.85" y2="1">
+      <stop offset="0" stop-color="#f4dede"/>
+      <stop offset="0.45" stop-color="#e8c9c9"/>
+      <stop offset="1" stop-color="#d4a574"/>
+    </linearGradient>
+    <linearGradient id="w1gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#e8c9a8"/>
+      <stop offset="0.5" stop-color="#c9a961"/>
+      <stop offset="1" stop-color="#b8935f"/>
+    </linearGradient>
+    <linearGradient id="w1sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="w1glow" cx="0.5" cy="0.3" r="0.62">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="1000" fill="url(#w1bg)"/>
+  <circle cx="400" cy="320" r="310" fill="url(#w1glow)"/>
+  <ellipse cx="400" cy="892" rx="215" ry="26" fill="#8b7355" opacity="0.16"/>
+
+  <path d="M344 258 C352 208 372 184 400 176" fill="none" stroke="#c9a961" stroke-width="7" stroke-linecap="round"/>
+  <path d="M456 258 C448 208 428 184 400 176" fill="none" stroke="#c9a961" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M336 262 C360 240 380 236 400 252 C420 236 440 240 464 262 L474 432 L326 432 Z" fill="url(#w1gown)"/>
+  <path d="M326 432 L474 432 C520 604 562 762 592 874 C520 902 280 902 208 874 C238 762 280 604 326 432 Z" fill="url(#w1gown)"/>
+  <path d="M352 440 C330 620 300 762 268 872 C296 884 324 890 352 893 C350 700 352 560 374 440 Z" fill="url(#w1sheen)" opacity="0.55"/>
+  <path d="M470 446 C494 620 528 764 560 872 C540 880 520 886 500 889 C492 700 486 566 452 446 Z" fill="#8b7355" opacity="0.12"/>
+
+  <rect x="322" y="416" width="156" height="22" rx="11" fill="url(#w1gold)"/>
+  <circle cx="400" cy="427" r="9" fill="#faf7f2" opacity="0.9"/>
+
+  <path d="M336 262 C360 240 380 236 400 252 C420 236 440 240 464 262" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="3"/>
+
+  <g fill="#c9a961" opacity="0.75">
+    <path d="M150 180 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 z"/>
+    <path d="M652 236 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3 z"/>
+    <path d="M172 706 l3 10 10 3 -10 3 -3 10 -3 -10 -10 -3 10 -3 z"/>
+    <path d="M636 764 l4 12 12 4 -12 4 -4 12 -4 -12 -12 -4 12 -4 z"/>
+  </g>
+</svg>
